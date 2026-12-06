@@ -50,4 +50,20 @@
 - name: NetBIOS
   ansible.builtin.include_tasks:
     file: task_13_netbios.yml
+
+- name: SMB Client Signing and Guest Logon Hardening
+  ansible.builtin.include_tasks:
+    file: task_14_smb-client.yml
+
+- name: Remove PowerShell 2.0 and Disable WinHTTP WPAD
+  ansible.builtin.include_tasks:
+    file: task_15_powershell-v2-and-wpad.yml
+
+- name: Legacy Services, Credential Guard, and Anonymous Restrictions
+  ansible.builtin.include_tasks:
+    file: task_16_legacy-services-and-lsa.yml
+
+- name: Auditing, Event Logs, and Account Lockout Policy
+  ansible.builtin.include_tasks:
+    file: task_17_auditing-and-account-policy.yml
 ...
