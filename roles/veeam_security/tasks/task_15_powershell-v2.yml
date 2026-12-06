@@ -1,0 +1,6 @@
+---
+- name: Remove Windows PowerShell 2.0 Engine
+  ansible.windows.win_optional_feature:
+    name: MicrosoftWindowsPowerShellV2
+    state: absent
+...
