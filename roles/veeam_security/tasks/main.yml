@@ -55,9 +55,9 @@
   ansible.builtin.include_tasks:
     file: task_14_smb-client.yml
 
-- name: Remove PowerShell 2.0 and Disable WinHTTP WPAD
+- name: Remove Windows PowerShell 2.0 Engine
   ansible.builtin.include_tasks:
-    file: task_15_powershell-v2-and-wpad.yml
+    file: task_15_powershell-v2.yml
 
 - name: Legacy Services, Credential Guard, and Anonymous Restrictions
   ansible.builtin.include_tasks:
